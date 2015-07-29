@@ -1,21 +1,19 @@
-------
-#[Darwin](http://121.42.25.148/) 由 [北京久其智通数据科技有限公司](http://www.9zdata.com/) 出品
-##一、获取介质
-###请访问Darwin[首页](http://www.9zdata.com/)获取最新的介质。
-##
+##一、安装程序获取
+>请访问[Darwin安装源码库](https://github.com/9zdata-darwin/Darwin)，选择最新的稳定版（Tag），下载安装文件
+
 ##二、安装部署
 ###1、准备工作
-####* 请确认安装主机可以访问Hadoop。
-####* 提供Mysql服务。
-#####* PS：请确保安装主机可正常访问Mysql服务。
+* 请确认已经有可访问的Hadoop集群，且集群的Spark等服务版本符合要求，且Hadoop Namenode可被访问
+* 请确认有正常运行，可被访问的Mysql数据库服务，且有账号具备创建库表的权限
+
 ###2、安装
-####1）解压缩
-#####unzip darwin_installer-5.0.x.zip
-#####目录结构如下
-#####截图
-#####截图
-#####截图
-####2）执行安装脚本
+1）解压缩
+>cd install-pkgs<br>
+>unzip darwin_installer-5.0.x.zip<br>
+>解压后目录结构如下<br>
+>![](https://github.com/9zdata-darwin/Darwin/blob/master/images/unzip.jpg)
+
+* 2）执行安装脚本
 #####./darwin-install
 #####安装流程
 #####截图
