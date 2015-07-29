@@ -13,33 +13,49 @@
 >解压后目录结构如下<br>
 >![](https://github.com/9zdata-darwin/Darwin/blob/master/images/unzip.jpg)
 
-* 2）执行安装脚本
-#####./darwin-install
-#####安装流程
-#####截图
-#####截图
-#####截图
-#####安装成功后，在浏览器中打开提示URL进行下一步配置。
-###3、部署
-####1）协议许可
-#####截图
-#####截图
-#####截图
-####2）初始化数据库
-#####截图
-#####截图
-#####截图
-####3）添加主机
-#####截图
-#####截图
-#####截图
-####4）添加服务
-#####截图
-#####截图
-#####截图
-####5）测试流程
-#####截图
-#####截图
-#####截图
+2）执行安装脚本
 
-####流程测试成功，恭喜您！至此Darwin已经成功安装。
+安装流程为一个自动化脚本，仅需执行以下命令<br>
+
+>./darwin-install
+
+其执行细节如下：
+
+* 2.1检查系统环境
+
+>![](https://github.com/9zdata-darwin/Darwin/blob/master/images/installing-init-system.jpg)
+
+* 2.2安装Darwin，成功则显示下一步在浏览器中的操作指导
+
+>![](https://github.com/9zdata-darwin/Darwin/blob/master/images/installing-installdarwin.jpg)
+
+
+* 2.3 Web配置 - 许可界面
+
+>![](https://github.com/9zdata-darwin/Darwin/blob/master/images/license.jpg)
+
+* 2.4 Web配置 - 初始化Darwin数据库
+
+>![](https://github.com/9zdata-darwin/Darwin/blob/master/images/init-db.jpg)
+
+* 2.5 Web配置 - 初始化Darwin数据库成功后，以管理员账号登录，进行系统设置，界面上提示下一步操作
+
+>![](https://github.com/9zdata-darwin/Darwin/blob/master/images/init-success.jpg)
+
+* 2.6 Web配置 - 登录界面
+
+>![](https://github.com/9zdata-darwin/Darwin/blob/master/images/loginpage.jpg)
+
+* 2.7 Web配置 - 使用2.5步提示的账号登录后，添加主机节点，部署系统服务
+
+>![](https://github.com/9zdata-darwin/Darwin/blob/master/images/main-page.jpg)
+
+* 2.8 Web配置 - 添加主机节点
+
+>![](https://github.com/9zdata-darwin/Darwin/blob/master/images/add-node-edit.jpg)
+
+* 2.9 Web配置 - 按引导添加服务
+
+* 2.10 Web配置 - 按引导添加流程，测试
+
+>流程测试成功，恭喜您！至此Darwin已经成功安装。
