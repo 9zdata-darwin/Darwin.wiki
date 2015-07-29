@@ -1,13 +1,13 @@
 ------
 #[Darwin](http://121.42.25.148/) 由 [北京久其智通数据科技有限公司](http://www.9zdata.com/) 出品
 ##一、获取介质
-###请点击[下载](http://www.9zdata.com/)获取介质。
+###请访问Darwin首页(http://www.9zdata.com/)获取最新的介质。
 ##
 ##二、安装部署
 ###1、准备工作
 ####* 请确认安装主机可以访问Hadoop。
 ####* 提供Mysql服务。
-#####* PS：如果您的系统为CentOS 6.X版本，只需简单配置就可使用内置的Mysql服务。
+#####* PS：请确保安装主机可正常访问Mysql服务。
 ###2、安装
 ####1）解压缩
 #####unzip darwin_installer-5.0.x.zip
