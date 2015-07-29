@@ -1,7 +1,7 @@
 ------
 #[Darwin](http://121.42.25.148/) 由 [北京久其智通数据科技有限公司](http://www.9zdata.com/) 出品
 ##一、获取介质
-###请访问[Darwin首页](http://www.9zdata.com/)获取最新的介质。
+###请访问Darwin[首页](http://www.9zdata.com/)获取最新的介质。
 ##
 ##二、安装部署
 ###1、准备工作
