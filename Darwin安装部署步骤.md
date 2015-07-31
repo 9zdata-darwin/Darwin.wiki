@@ -1,5 +1,5 @@
 ##一、安装程序获取
->请访问[Darwin安装源码库](https://github.com/9zdata-darwin/Darwin)，选择最新的稳定版（Tag），下载安装文件
+>请访问[Darwin云盘](http://pan.baidu.com/s/1gd1wz3H)，选择最新的稳定版（Tag），下载安装文件
 
 ##二、安装部署
 ###1、准备工作
